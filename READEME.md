@@ -367,7 +367,7 @@ O cronograma técnico será:
 - Testes, validação e documentação final
 
 ## Arquitetura do Sistema
-![Arquitetura do EV ChargeOps](diagrama//arquitetura-ev-chargeops.png)
+![Arquitetura do EV ChargeOps](diagrama/arquitetura-ev-chargeops.png)
 
 
 
