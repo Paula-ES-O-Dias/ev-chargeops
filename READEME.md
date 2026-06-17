@@ -366,8 +366,7 @@ O cronograma técnico será:
 - Implementação da detecção de anomalias
 - Testes, validação e documentação final
 
-## Arquitetura do Sistema
-![Arquitetura do EV ChargeOps](diagrama/arquitetura-ev-chargeops.png)
+O diagrama de arquitetura desenvolvido para o EV ChargeOps encontra-se disponível na pasta diagrama deste repositório.
 
 
 
