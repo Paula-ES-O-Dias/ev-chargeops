@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: postgres:17
+    container_name: evchargeops-postgres
+    environment:
+      POSTGRES_DB: evchargeops
+      POSTGRES_USER: evchargeops
+      POSTGRES_PASSWORD: evchargeops
+    ports:
+        - "5433:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:
